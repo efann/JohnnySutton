@@ -6,7 +6,10 @@
   <component name="ChangeListManager">
     <list default="true" id="c4cf771f-d371-4e09-b802-6e7b9ef813fa" name="Changes" comment="Fixing document.write issues.">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/themes/custom/barrio_child/js/beo.routines/beo.routines.js" beforeDir="false" afterPath="$PROJECT_DIR$/themes/custom/barrio_child/js/beo.routines/beo.routines.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/themes/custom/barrio_child/css/style.css" beforeDir="false" afterPath="$PROJECT_DIR$/themes/custom/barrio_child/css/style.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/themes/custom/barrio_child/js/barrio.theme/barrio.theme.css" beforeDir="false" afterPath="$PROJECT_DIR$/themes/custom/barrio_child/js/barrio.theme/barrio.theme.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/themes/custom/barrio_child/js/barrio.theme/barrio.theme.js" beforeDir="false" afterPath="$PROJECT_DIR$/themes/custom/barrio_child/js/barrio.theme/barrio.theme.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/themes/custom/barrio_child/templates/layout/html.html.twig" beforeDir="false" afterPath="$PROJECT_DIR$/themes/custom/barrio_child/templates/layout/html.html.twig" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -74,7 +77,9 @@
   </component>
   <component name="ComposerSettings" synchronizationState="SYNCHRONIZE">
     <pharConfigPath>$PROJECT_DIR$/composer.json</pharConfigPath>
-    <execution />
+    <execution>
+      <execution />
+    </execution>
   </component>
   <component name="DrupalConfiguration" enabled="true" version="8">
     <drupalPath>$PROJECT_DIR$</drupalPath>
@@ -107,6 +112,65 @@
   <component name="McpProjectServerCommands">
     <commands />
     <urls />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.3886268833702657E-116" />
+      <entry key="MS500" value="6.737784457869813E-24" />
+      <entry key="S2" value="1.6111251548551559E-6" />
+      <entry key="S5" value="0.00481783266688639" />
+      <entry key="S10" value="0.0694132291348078" />
+      <entry key="S30" value="0.4247544412551854" />
+      <entry key="S60" value="0.7584815228863252" />
+      <entry key="M2" value="1.1433235294826647" />
+      <entry key="M5" value="1.5664587063609599" />
+      <entry key="M10" value="1.7636944421526541" />
+      <entry key="M15" value="1.837717920343307" />
+      <entry key="M30" value="1.9163762920953467" />
+      <entry key="H1" value="1.9575458987560448" />
+      <entry key="H2" value="1.9786096056329565" />
+      <entry key="H4" value="1.9892636137236346" />
+      <entry key="D1" value="1.9982048513499437" />
+      <entry key="W1" value="1.9997434089576396" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0" />
+      <entry key="S5" value="1.0" />
+      <entry key="S10" value="1.0" />
+      <entry key="S30" value="1.0" />
+      <entry key="S60" value="1.0" />
+      <entry key="M2" value="1.0" />
+      <entry key="M5" value="1.0" />
+      <entry key="M10" value="1.0" />
+      <entry key="M15" value="1.0" />
+      <entry key="M30" value="1.0" />
+      <entry key="H1" value="1.0" />
+      <entry key="H2" value="1.0" />
+      <entry key="H4" value="1.0" />
+      <entry key="D1" value="1.0" />
+      <entry key="W1" value="1.0" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.0023226701464896886" />
+      <entry key="MS500" value="0.2973017787506803" />
+      <entry key="S2" value="0.7384141234642211" />
+      <entry key="S5" value="0.8898278133623975" />
+      <entry key="S10" value="1.0048752569072552" />
+      <entry key="S30" value="1.3931344287691683" />
+      <entry key="S60" value="1.7391182648847119" />
+      <entry key="M2" value="2.132257039247453" />
+      <entry key="M5" value="2.5615768580774176" />
+      <entry key="M10" value="2.7611620666231516" />
+      <entry key="M15" value="2.8360079032393815" />
+      <entry key="M30" value="2.9155100041810296" />
+      <entry key="H1" value="2.9571098571222048" />
+      <entry key="H2" value="2.97839085033849" />
+      <entry key="H4" value="2.9891540511785033" />
+      <entry key="D1" value="2.9981865651359736" />
+      <entry key="W1" value="2.999740796008337" />
+    </decayedShown>
   </component>
   <component name="PhpWorkspaceProjectConfiguration" interpreter_name="/bin/php">
     <include_path>
@@ -207,43 +271,46 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;DefaultHtmlFileTemplate&quot;: &quot;HTML File&quot;,
-    &quot;RunOnceActivity.MCP Project settings loaded&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.OpenProjectViewOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
-    &quot;WebServerToolWindowFactoryState&quot;: &quot;true&quot;,
-    &quot;WebServerToolWindowPanel.toolwindow.highlight.mappings&quot;: &quot;true&quot;,
-    &quot;WebServerToolWindowPanel.toolwindow.highlight.symlinks&quot;: &quot;true&quot;,
-    &quot;WebServerToolWindowPanel.toolwindow.show.date&quot;: &quot;false&quot;,
-    &quot;WebServerToolWindowPanel.toolwindow.show.permissions&quot;: &quot;false&quot;,
-    &quot;WebServerToolWindowPanel.toolwindow.show.size&quot;: &quot;false&quot;,
-    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
-    &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
-    &quot;last_opened_file_path&quot;: &quot;D:/PhpStorm/JohnnySutton&quot;,
-    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
-    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
-    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
-    &quot;nodejs_package_manager_path&quot;: &quot;yarn&quot;,
-    &quot;settings.editor.selected.configurable&quot;: &quot;preferences.editor&quot;,
-    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "DefaultHtmlFileTemplate": "HTML File",
+    "RunOnceActivity.MCP Project settings loaded": "true",
+    "RunOnceActivity.OpenProjectViewOnStart": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "WebServerToolWindowFactoryState": "true",
+    "WebServerToolWindowPanel.toolwindow.highlight.mappings": "true",
+    "WebServerToolWindowPanel.toolwindow.highlight.symlinks": "true",
+    "WebServerToolWindowPanel.toolwindow.show.date": "false",
+    "WebServerToolWindowPanel.toolwindow.show.permissions": "false",
+    "WebServerToolWindowPanel.toolwindow.show.size": "false",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "git-widget-placeholder": "master",
+    "ignore.virus.scanning.warn.message": "true",
+    "last_opened_file_path": "C:/Users/eddie/PHPStorm/JohnnySutton",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "yarn",
+    "settings.editor.selected.configurable": "preferences.editor",
+    "vue.rearranger.settings.migration": "true"
   }
-}</component>
+}]]></component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
-        <option value="bundled-js-predefined-d6986cc7102b-31caf2ab9e3c-JavaScript-PS-261.23567.149" />
-        <option value="bundled-php-predefined-a98d8de5180a-022fa7b8ab75-com.jetbrains.php.sharedIndexes-PS-261.23567.149" />
+        <option value="bundled-js-predefined-d6986cc7102b-9f26556bf277-JavaScript-PS-263.8311.189" />
+        <option value="bundled-php-predefined-a98d8de5180a-e98621204811-com.jetbrains.php.sharedIndexes-PS-263.8311.189" />
       </set>
     </attachedChunks>
   </component>
   <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="StructureViewState">
+    <option name="selectedTab" value="Twig" />
+  </component>
   <component name="TaskManager">
     <task active="true" id="Default" summary="Default task">
       <changelist id="c4cf771f-d371-4e09-b802-6e7b9ef813fa" name="Changes" comment="" />
@@ -269,6 +336,7 @@
       <workItem from="1777420560911" duration="765000" />
       <workItem from="1777426487618" duration="15000" />
       <workItem from="1777472171394" duration="10000" />
+      <workItem from="1796508186970" duration="3896000" />
     </task>
     <task id="LOCAL-00001" summary="Adding the Barrio Bootstrap theme">
       <option name="closed" value="true" />
