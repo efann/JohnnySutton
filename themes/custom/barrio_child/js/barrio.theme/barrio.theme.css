@@ -1,10 +1,16 @@
 /**
- * Updated on December 1, 2026
+ * Updated on December 9, 2026
 */
 
 h1.title
 {
   display: none;
+}
+
+a
+{
+  overflow-wrap: anywhere; /* Best for Flexbox/Grid containers */
+  word-wrap: break-word; /* Fallback for older browsers */
 }
 
 #main-wrapper
@@ -23,6 +29,8 @@ h1.title
     padding-top: 115px;
   }
 }
+
+
 
 /*----------------------------------------------------------------------------------------*/
 /*
