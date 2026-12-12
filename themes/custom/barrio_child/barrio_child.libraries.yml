@@ -1,7 +1,5 @@
 global-styling:
   version: VERSION
-  js:
-    js/global.js: {}
   css:
     component:
       css/colors.css: {}
@@ -61,9 +59,6 @@ theme.files:
 custom-loading:
 
   dependencies:
-    - core/drupal
-    - core/jquery
-    - core/once
     - barrio_child/beo.routines
     - barrio_child/barrio.theme
     - barrio_child/theme.files
