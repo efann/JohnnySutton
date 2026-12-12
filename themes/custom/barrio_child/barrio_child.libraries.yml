@@ -40,7 +40,6 @@ beo.routines:
     js/beo.routines/beo.routines.js: {}
   dependencies:
     - core/jquery
-    - barrio_child/jquery.ui
 
 barrio.theme:
   # We now only want the beo.routines.js, not the css
